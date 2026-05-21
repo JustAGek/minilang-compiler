@@ -1,0 +1,10 @@
+func main(): void {
+    int a = 3;
+    int b = 4;
+    int c = (a + b) * 2;
+    if (c > 10) {
+        print(c);
+    } else {
+        print(0);
+    }
+}

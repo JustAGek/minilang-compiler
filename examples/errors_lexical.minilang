@@ -1,0 +1,3 @@
+int x = @5;
+int y = #10;
+float z = 3.14$;

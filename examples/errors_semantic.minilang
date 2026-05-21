@@ -1,0 +1,9 @@
+func main(): void {
+    int x = "hello";
+    y = 10;
+    int x = 5;
+    bool flag = 3 + true;
+    if (42) {
+        print(1);
+    }
+}

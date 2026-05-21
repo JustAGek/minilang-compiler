@@ -1,0 +1,15 @@
+int x = 1;
+
+func foo(): void {
+    int x = 2;
+    {
+        int x = 3;
+        print(x);
+    }
+    print(x);
+}
+
+func main(): void {
+    foo();
+    print(x);
+}
